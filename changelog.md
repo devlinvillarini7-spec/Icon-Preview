@@ -1,3 +1,6 @@
+# 1.1.1
+-port to Geode v6 (GD 2.2091) - that all
+
 # 1.1.0
 - Ported to Geode v5 (GD 2.2081)
 - Added a setting to add basic compatibility with Megahack v9's Iconic feature. (That's the name of the feature i'm not being funny)
